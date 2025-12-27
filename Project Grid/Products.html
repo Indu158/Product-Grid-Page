@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Grid</title>
+    <link rel="stylesheet" href="C:\Users\gujar\OneDrive\Desktop\tasks\Project Grid\Products.css">
+</head>
+<body>
+
+<h1 class="title">Product-Grid Page</h1>
+
+<div class="product-grid">
+
+    <div class="product-card" onclick="toggleActions(this)">
+        <img src="C:\Users\gujar\OneDrive\Desktop\tasks\Images\smart watch.webp" Grid\images\smart watch.webp alt="Product">
+        <h3>Smart Watch</h3>
+        <p class="price">₹2,999</p>
+
+        <p class="info">👁 Views: <span>1,200</span></p>
+        <p class="info">🛒 Bought: <span class="bought">475</span></p>
+
+        <div class="actions">
+            <button onclick="addToCart(event)">Add to Cart</button>
+            <button class="buy" onclick="buyNow(event, this)">Buy Now</button>
+        </div>
+    </div>
+
+    <div class="product-card" onclick="toggleActions(this)">
+        <img src="C:\Users\gujar\OneDrive\Desktop\tasks\Images\wireless headphones.webp" alt="Product">
+        <h3>Wireless Headphones</h3>
+        <p class="price">₹1,499</p>
+
+        <p class="info">👁 Views: <span>890</span></p>
+        <p class="info">🛒 Bought: <span class="bought">280</span></p>
+
+        <div class="actions">
+            <button onclick="addToCart(event)">Add to Cart</button>
+            <button class="buy" onclick="buyNow(event, this)">Buy Now</button>
+        </div>
+    </div>
+
+    <div class="product-card" onclick="toggleActions(this)">
+        <img src="C:\Users\gujar\OneDrive\Desktop\tasks\Images\car.jpg" alt="Product">
+        <h3>FUNVERSE Remote Controlled Racing Car</h3>
+        <p class="price">₹886</p>
+
+        <p class="info">👁 Views: <span>2,000</span></p>
+        <p class="info">🛒 Bought: <span class="bought">1,600</span></p>
+
+        <div class="actions">
+            <button onclick="addToCart(event)">Add to Cart</button>
+            <button class="buy" onclick="buyNow(event, this)">Buy Now</button>
+        </div>
+    </div>
+
+    <div class="product-card" onclick="toggleActions(this)">
+        <img src="C:\Users\gujar\OneDrive\Desktop\tasks\Images\blutooth speaker.jpg" alt="Product">
+        <h3>Speaker</h3>
+        <p class="price">₹1,155</p>
+
+        <p class="info">👁 Views: <span>290</span></p>
+        <p class="info">🛒 Bought: <span class="bought">150</span></p>
+
+        <div class="actions">
+            <button onclick="addToCart(event)">Add to Cart</button>
+            <button class="buy" onclick="buyNow(event, this)">Buy Now</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="Products.js"></script>
+</body>
+</html>
